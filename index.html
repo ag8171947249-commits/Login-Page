@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Login Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background">
+        <div class="glow glow1"></div>
+        <div class="glow glow2"></div>
+        <div class="glow glow3"></div>
+    </div>
+
+    <div class="login-card">
+
+        <div class="logo">
+            <div class="logo-icon">N</div>
+            <span>NEXORA</span>
+        </div>
+
+        <div class="welcome">
+            <p class="tag">WELCOME BACK</p>
+            <h1>Sign <span>In.</span></h1>
+            <p class="description">
+                Enter your details to access your account.
+            </p>
+        </div>
+
+        <form>
+
+            <div class="input-group">
+                <label>Email Address</label>
+                <div class="input-field">
+                    <span class="icon">✉</span>
+                    <input type="email" placeholder="name@example.com" required>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <div class="input-field">
+                    <span class="icon">◈</span>
+                    <input type="password" id="password" placeholder="Enter password" required>
+                    <span class="show-btn" onclick="showPassword()">SHOW</span>
+                </div>
+            </div>
+
+            <div class="options">
+                <label class="remember">
+                    <input type="checkbox">
+                    <span>Remember me</span>
+                </label>
+
+                <a href="#">Forgot password?</a>
+            </div>
+
+            <button type="submit" class="signin-btn">
+                <span>Sign In</span>
+                <span class="arrow">↗</span>
+            </button>
+
+        </form>
+
+        <div class="or">
+            <span>OR</span>
+        </div>
+
+        <div class="social">
+            <button type="button">G &nbsp; Google</button>
+            <button type="button">⌘ &nbsp; GitHub</button>
+        </div>
+
+        <p class="signup">
+            New to Nexora? <a href="#">Create account</a>
+        </p>
+
+        <div class="footer">
+            <span>● SECURE LOGIN</span>
+            <span>© 2026 NEXORA</span>
+        </div>
+
+    </div>
+
+    <script>
+        function showPassword() {
+            const password = document.getElementById("password");
+            const button = document.querySelector(".show-btn");
+
+            if (password.type === "password") {
+                password.type = "text";
+                button.innerText = "HIDE";
+            } else {
+                password.type = "password";
+                button.innerText = "SHOW";
+            }
+        }
+    </script>
+
+</body>
+</html>
